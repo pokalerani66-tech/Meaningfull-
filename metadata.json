@@ -1,0 +1,8 @@
+{
+  "name": "BlueLink Terminal Pro",
+  "description": "A high-performance Serial Bluetooth terminal for DIY hardware projects, featuring real-time logging, GATT characteristic management, and AI-powered data analysis.",
+  "requestFramePermissions": [
+    "bluetooth",
+    "geolocation"
+  ]
+}
